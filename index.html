@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>WebKopi - Kedai Kopi</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+
+<body>
+    <header>
+        <h1>WebKopi</h1>
+        <p>Kedai kopi dengan cita rasa lokal.</p>
+    </header>
+
+    <nav>
+        <!-- Link menuju bagian Home -->
+        <a href="#home">Home</a>
+
+        <!-- Link menuju bagian Tentang Kami -->
+        <a href="#about">Tentang Kami</a>
+
+        <!-- Link menuju bagian Menu -->
+        <a href="#menu">Menu</a>
+
+        <!-- Link menuju bagian Kontak -->
+        <a href="#contact">Kontak</a>
+    </nav>
+
+    <!-- 
+         MAIN
+         Berisi seluruh konten utama website.
+          -->
+    <main>
+        <section id="home" class="hero">
+            <!-- Judul utama -->
+            <h2>Selamat Datang di WebKopi</h2>
+
+            <!-- Deskripsi singkat -->
+            <p>
+                Nikmati kopi pilihan dengan suasana
+                yang nyaman dan menyenangkan.
+            </p>
+
+            <!-- Link menuju bagian menu -->
+            <a href="#menu" class="button">
+                Lihat Menu
+            </a>
+
+        </section>
+
+        <section id="about">
+            <!-- Judul section -->
+            <h2>Tentang Kami</h2>
+
+            <!-- Paragraf pertama -->
+            <p>
+                WebKopi adalah kedai kopi yang menyediakan
+                berbagai pilihan kopi berkualitas.
+            </p>
+
+            <!-- Paragraf kedua -->
+            <p>
+                Kami menggunakan biji kopi pilihan dari
+                berbagai daerah di Indonesia dan
+                menyajikannya dalam suasana yang nyaman.
+            </p>
+        </section>
+
+        <section id="menu">
+            <!-- Judul section -->
+            <h2>Menu Kami</h2>
+
+        <!-- Tombol filter kategori menu -->
+        <div class="filter-menu">
+            <button class="filter-btn active" data-filter="semua">
+                Semua
+            </button>
+
+            <button class="filter-btn" data-filter="kopi">
+                Kopi
+            </button>
+
+            <button class="filter-btn" data-filter="non-kopi">
+                Non-Kopi
+            </button>
+        </div>
+
+            <div class="menu-container">
+                <!--MENU ITEM 1-->
+                <article class="menu-card" data-category="kopi">
+                	<img
+			            src="images/Americano.jpg"
+			            alt="Secangkir kopi Americano"
+			        >
+                    <!-- Nama produk -->
+                    <h3>Americano</h3>
+                    <!-- Deskripsi produk -->
+                    <p>
+                        Kopi espresso dengan tambahan
+                        air yang memiliki rasa kuat.
+                    </p>
+                    <!-- Harga produk -->
+                    <p class="price">
+                        Rp18.000
+                    </p>
+                </article>
+
+                <!--MENU ITEM 2-->
+                <article class="menu-card" data-category="kopi">
+
+                	<img
+			            src="Latte.jpg"
+			            alt="Secangkir kopi Café Latte"
+			        >
+                    <!-- Nama produk -->
+                    <h3>Café Latte</h3>
+
+                    <!-- Deskripsi produk -->
+                    <p>
+                        Perpaduan espresso dengan susu
+                        yang lembut dan creamy.
+                    </p>
+
+                    <!-- Harga produk -->
+                    <p class="price">
+                        Rp22.000
+                    </p>
+
+                </article>
+
+
+                <!--MENU ITEM 3-->
+                <article class="menu-card" data-category="kopi">
+                	<img
+			            src="Cappucino.jpg"
+			            alt="Secangkir kopi Cappuccino"
+			        >
+
+                    <!-- Nama produk -->
+                    <h3>Cappuccino</h3>
+
+                    <!-- Deskripsi produk -->
+                    <p>
+                        Perpaduan espresso, susu,
+                        dan foam yang lembut.
+                    </p>
+
+                    <!-- Harga produk -->
+                    <p class="price">
+                        Rp22.000
+                    </p>
+
+                </article>
+
+                <!-- Menu Item 4 -->
+                <article class="menu-card" data-category="non-kopi">
+                    <img src="images/Matcha.jpg" alt="Matcha Latte">
+
+                    <h3>Matcha Latte</h3>
+
+                    <p>
+                        Minuman matcha dengan susu yang lembut
+                        dan rasa yang menyegarkan.
+                    </p>
+
+                    <p class="price">Rp25.000</p>
+                </article>
+
+                <!-- Menu Item 5 -->
+                <article class="menu-card" data-category="non-kopi">
+                    <img src="images/Chocolate.jpg" alt="Chocolate">
+
+                    <h3>Chocolate</h3>
+
+                    <p>
+                        Minuman cokelat dengan rasa yang
+                        manis dan creamy.
+                    </p>
+
+                    <p class="price">Rp24.000</p>
+                </article>
+
+
+
+            </div>
+
+        </section>
+
+        <section id="contact">
+             <h2>Kontak Kami</h2>
+             <p>
+                Hubungi kami untuk mendapatkan informasi
+                lebih lanjut mengenai WebKopi.
+            </p>
+
+            <div class="contact-info">
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:info@webkopi.com">
+                        info@webkopi.com
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Telepon:</strong>
+                    <a href="tel:+6281234567890">
+                        +62 812-3456-7890
+                    </a>
+                </p>
+            </div>
+
+            <form id="contactForm" novalidate>
+              <!-- Input nama -->
+                <div class="form-group">
+                    <label for="name">
+                        Nama
+                    </label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Masukkan nama Anda"
+                    >
+                </div>
+
+                <!-- Input email -->
+                <div class="form-group">
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Masukkan email Anda"
+                    >
+
+                </div>
+
+                <!-- Input pesan -->
+                <div class="form-group">
+
+                    <label for="message">
+                        Pesan
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Tulis pesan Anda"
+                    ></textarea>
+
+                </div>
+                <!-- Tombol submit -->
+                <button type="submit">
+                    Kirim Pesan
+                </button>
+
+                <!-- Tempat menampilkan pesan validasi -->
+                <p id="formMessage" role="status" aria-live="polite"></p>
+
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <!-- Copyright website -->
+        <p>
+            &copy; 2026 WebKopi.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    
+    <!-- Tombol kembali ke atas -->
+    <button id="backToTop" aria-label="Kembali ke atas">
+        ↑
+    </button>
+
+</body>
+</html>

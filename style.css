@@ -1,0 +1,541 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* 
+   CSS VARIABLES
+   Menyimpan nilai warna yang digunakan berulang kali.
+    */
+
+:root {
+    /* Warna utama website */
+    --primary: #8b5e3c;
+
+    /* Warna utama yang lebih gelap */
+    --primary-dark: #5f3d26;
+
+    /* Warna background */
+    --background: #f8f5f1;
+
+    /* Warna teks */
+    --text: #333333;
+
+    /* Warna putih */
+    --white: #ffffff;
+
+    /* Warna border */
+    --border: #dddddd;
+}
+
+
+
+body {
+    /* Jenis font */
+    font-family: Arial, sans-serif;
+
+    /* Warna teks */
+    color: var(--text);
+
+    /* Warna background */
+    background-color: var(--white);
+
+    /* Jarak antarbaris */
+    line-height: 1.6;
+}
+
+
+header {
+    /* Gambar menjadi background header */
+    background-image: url("caffee.jpg");
+
+    /* Gambar memenuhi area header */
+    background-size: cover;
+
+    /* Posisi gambar di tengah */
+    background-position: center;
+
+    /* Jangan ulangi gambar */
+    background-repeat: no-repeat;
+
+    /* Warna teks */
+    color: var(--white);
+
+    /* Ukuran header tetap mengikuti ukuran sebelumnya */
+    padding: 3rem 1.5rem;
+
+    /* Posisi teks */
+    text-align: center;
+
+    /* Diperlukan untuk overlay */
+    position: relative;
+}
+
+header::before {
+    content: "";
+
+    /* Overlay memenuhi seluruh header */
+    position: absolute;
+    inset: 0;
+
+    /* Lapisan hitam transparan */
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+/* Teks berada di atas overlay */
+header h1,
+header p {
+    position: relative;
+    z-index: 1;
+}
+
+nav {
+    /* Mengaktifkan Flexbox */
+    display: flex;
+
+    /* Menu berada di tengah */
+    justify-content: center;
+
+    /* Jarak antar menu */
+    gap: 2rem;
+
+    /* Jarak dalam */
+    padding: 1rem;
+
+    /* Background */
+    background-color: var(--primary-dark);
+}
+
+nav a {
+    /* Warna teks */
+    color: var(--white);
+
+    /* Menghilangkan garis bawah */
+    text-decoration: none;
+
+    /* Menebalkan teks */
+    font-weight: bold;
+
+    /* Transisi sederhana */
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    /* Mengubah warna teks */
+    color: #ffd8a8;
+}
+
+main {
+    /* Membatasi lebar konten */
+    max-width: 1100px;
+
+    /* Membuat konten berada di tengah */
+    margin: 0 auto;
+
+    /* Jarak horizontal */
+    padding: 0 1.5rem;
+}
+
+section {
+    /* Jarak vertikal */
+    padding: 5rem 0;
+
+    /* Garis pemisah */
+    border-bottom: 1px solid var(--border);
+}
+
+section h2 {
+    /* Ukuran judul */
+    font-size: 2rem;
+
+    /* Warna */
+    color: var(--primary-dark);
+
+    /* Jarak bawah */
+    margin-bottom: 1rem;
+}
+
+.hero {
+    /* Teks berada di tengah */
+    text-align: center;
+
+    /* Background */
+    background-color: var(--background);
+}
+
+.hero h2 {
+
+    /* Ukuran judul */
+    font-size: 2.5rem;
+
+    /* Warna */
+    color: var(--primary-dark);
+
+}
+
+
+.hero p {
+
+    /* Lebar maksimum paragraf */
+    max-width: 650px;
+
+    /* Menempatkan paragraf di tengah */
+    margin: 0 auto 2rem;
+
+}
+
+
+.button {
+
+    /* Menampilkan sebagai inline-block */
+    display: inline-block;
+
+    /* Background */
+    background-color: var(--primary);
+
+    /* Warna teks */
+    color: var(--white);
+
+    /* Menghilangkan garis bawah */
+    text-decoration: none;
+
+    /* Jarak dalam */
+    padding: 0.8rem 1.5rem;
+
+    /* Sudut */
+    border-radius: 6px;
+
+    /* Animasi */
+    transition: background-color 0.3s ease;
+
+}
+
+
+.button:hover {
+
+    /* Background menjadi lebih gelap */
+    background-color: var(--primary-dark);
+
+}
+
+#about {
+    background-color: var(--white);
+    text-align: center;
+}
+
+#about p {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+
+.menu-container {
+    /* Mengaktifkan CSS Grid */
+    display: grid;
+
+    /* Membuat tiga kolom dengan ukuran sama */
+    grid-template-columns: repeat(3, 1fr);
+
+    /* Jarak antarcard */
+    gap: 1.5rem;
+}
+
+.menu-card {
+    /* Background card */
+    background-color: var(--background);
+
+    /* Jarak dalam */
+    padding: 1.5rem;
+
+    /* Border */
+    border: 1px solid var(--border);
+
+    /* Sudut card */
+    border-radius: 10px;
+
+    /* Animasi */
+    transition: transform 0.3s ease;
+}
+.menu-card:hover {
+    /* Menggeser card sedikit ke atas */
+    transform: translateY(-5px);
+}
+.menu-card h3 {
+    /* Warna */
+    color: var(--primary);
+
+    /* Jarak bawah */
+    margin-bottom: 0.5rem;
+}
+.menu-card p {
+    margin-bottom: 1rem;
+}
+.menu-card .price {
+    /* Membuat teks lebih tebal */
+    font-weight: bold;
+
+    /* Warna */
+    color: var(--primary-dark);
+
+    /* Jarak atas */
+    margin-top: 1rem;
+}
+
+
+.contact-info {
+
+    /* Jarak vertikal */
+    margin: 1.5rem 0;
+
+}
+
+
+.contact-info a {
+
+    /* Warna */
+    color: var(--primary);
+
+    /* Ketebalan */
+    font-weight: bold;
+
+}
+
+form {
+
+    /* Lebar maksimum */
+    max-width: 600px;
+
+    /* Jarak atas */
+    margin-top: 2rem;
+
+}
+
+
+.form-group {
+
+    /* Jarak bawah antarfield */
+    margin-bottom: 1.2rem;
+}
+.form-group label {
+
+    /* Menampilkan label sebagai blok */
+    display: block;
+
+    /* Menebalkan label */
+    font-weight: bold;
+
+    /* Jarak bawah */
+    margin-bottom: 0.5rem;
+
+}
+
+.form-group input,
+.form-group textarea {
+
+    /* Lebar penuh */
+    width: 100%;
+
+    /* Jarak dalam */
+    padding: 0.8rem;
+
+    /* Border */
+    border: 1px solid #cccccc;
+
+    /* Sudut */
+    border-radius: 6px;
+
+    /* Ukuran font */
+    font-size: 1rem;
+
+    /* Font mengikuti body */
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+
+    /* Menghilangkan outline bawaan */
+    outline: none;
+
+    /* Warna border */
+    border-color: var(--primary);
+}
+
+
+form button {
+    /* Background */
+    background-color: var(--primary);
+
+    /* Warna teks */
+    color: var(--white);
+
+    /* Menghilangkan border */
+    border: none;
+
+    /* Jarak dalam */
+    padding: 0.8rem 1.5rem;
+
+    /* Sudut */
+    border-radius: 6px;
+
+    /* Ukuran font */
+    font-size: 1rem;
+
+    /* Cursor */
+    cursor: pointer;
+
+    /* Animasi */
+    transition: background-color 0.3s ease;
+}
+
+
+form button:hover {
+
+    /* Warna lebih gelap */
+    background-color: var(--primary-dark);
+
+}
+
+footer {
+    /* Background */
+    background-color: var(--primary-dark);
+
+    /* Warna teks */
+    color: var(--white);
+
+    /* Jarak dalam */
+    padding: 2rem 1.5rem;
+
+    /* Posisi teks */
+    text-align: center;
+}
+
+
+@media (max-width: 768px) {
+    header h1 {
+        /* Ukuran judul diperkecil */
+        font-size: 2.2rem;
+    }
+    nav {
+        /* Mengubah arah Flexbox */
+        flex-direction: column;
+
+        /* Semua item berada di tengah */
+        align-items: center;
+
+        /* Mengurangi jarak */
+        gap: 0.8rem;
+    }
+    .hero h2 {
+        /* Ukuran judul diperkecil */
+        font-size: 2rem;
+    }
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+    section {
+        padding: 3rem 0;
+    }
+}
+
+.menu-card img {
+    /* Lebar gambar mengikuti card */
+    width: 100%;
+
+    /* Tinggi gambar dibuat seragam */
+    height: 220px;
+
+    /* Gambar tidak berubah proporsi */
+    object-fit: cover;
+
+    /* Sudut gambar mengikuti card */
+    border-radius: 8px;
+
+    /* Jarak gambar dengan nama produk */
+    margin-bottom: 1rem;
+}
+
+
+/* FILTER KATEGORI MENU */
+
+.filter-menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.filter-btn {
+    padding: 0.8rem 1.5rem;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    background-color: var(--white);
+    color: var(--primary-dark);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Tombol saat disentuh pointer */
+.filter-btn:hover {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+/* Tombol kategori yang aktif */
+.filter-btn.active {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+
+/* PESAN VALIDASI FORM */
+
+#formMessage {
+    margin-top: 1rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+#formMessage.error {
+    color: #c0392b;
+}
+
+#formMessage.success {
+    color: #198754;
+}
+
+
+/* TOMBOL BACK TO TOP */
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    width: 45px;
+    height: 45px;
+
+    background-color: var(--primary);
+    color: var(--white);
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 1.5rem;
+    cursor: pointer;
+
+    display: none;
+    z-index: 1000;
+}
+
+#backToTop:hover {
+    background-color: var(--primary-dark);
+}
+
+#backToTop.show {
+    display: block;
+}
